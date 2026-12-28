@@ -1,3 +1,6 @@
+# V4.0 upgrade
+Open the full Membership ZIP and read UPGRADE_V4_EN.md. Keep config.js; replace private member-app.html; optionally configure AI Edge Function and secrets. AI is separate from the browser.
+
 # Research Studio V3.2 Membership Edition — administrator deployment
 This document is for administrators. Website users should open **User guide** in the workspace for the 12 module-specific guides, or use the guest guide for the three demos.
 

@@ -1,3 +1,6 @@
+# Nâng cấp V4.0
+Đọc UPGRADE_V4_VI.md trong bộ Membership đầy đủ. Giữ config.js; thay private member-app.html; cấu hình Edge Function và secrets nếu cần AI.
+
 # Research Studio V3.2 Membership Edition
 ## Nâng cấp từ V3.1
 - Sao lưu config.js hiện tại. Thay toàn bộ file public bằng V3.2 nhưng giữ URL và publishable key. Thay cả member-app.html trong bucket private bằng bản V3.2. Hai thành phần phải cùng phiên bản. Không cần tạo lại user hay chạy lại SQL nếu V3.1 đã hoạt động. Thêm URL /index-en.html vào danh sách redirect.
